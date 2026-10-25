@@ -11,7 +11,9 @@
 | 项目 | 说明 |
 |------|------|
 | [tiny-gpt-zh](https://github.com/sworddemon85-create/tiny-gpt-zh) | 🤖 从零训练一个会写中文的迷你 GPT — 纯 PyTorch，约 300 行核心代码，含端到端冒烟训练测试 |
-| [imgslim](https://github.com/sworddemon85-create/imgslim) | 🗜️ 纯前端图片压缩工具 — 图片永不上传服务器，零依赖零构建，支持 WebP 转换与批量 ZIP 下载 |
+| [imgslim](https://github.com/sworddemon85-create/imgslim) | 🗜️ 纯前端图片压缩工具 — 图片永不上传服务器，支持格式转换、批量 ZIP、网格拼图与本地后端 |
+| [prompt-md](https://github.com/sworddemon85-create/prompt-md) | 📝 用 Markdown 管理 LLM 提示词模板 — `{{变量}}` 渲染与默认值，零依赖，库 + CLI |
+| [dupscan](https://github.com/sworddemon85-create/dupscan) | 🔍 零依赖重复文件扫描器 — SHA-256 内容判重，两段式大小分桶优化，JSON 报告 |
 | [awesome-llm-apps](https://github.com/sworddemon85-create/awesome-llm-apps) | 📚 收藏的 LLM 应用合集（AI Agents / RAG） |
 
 ## 🛠 技术栈
